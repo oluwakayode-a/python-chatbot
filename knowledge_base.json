@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "question": "Hey there!",
+      "answer": "Hello Sir/Ma!"
+    },
+    {
+      "question": "Hey!",
+      "answer": "Hi, how can I help you?"
+    },
+    {
+      "question": "Nice, well done!",
+      "answer": "Thanks. Need anything else?"
+    },
+    {
+      "question": "Hey hey",
+      "answer": "Hi hi"
+    }
+  ]
+}
